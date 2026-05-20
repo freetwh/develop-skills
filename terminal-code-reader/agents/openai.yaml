@@ -1,0 +1,4 @@
+interface:
+  display_name: "Terminal Code Reader"
+  short_description: "Read code from Terminal-hosted sessions safely"
+  default_prompt: "Use Terminal Code Reader to inspect code currently visible or reachable through a macOS Terminal session without editing remote files."

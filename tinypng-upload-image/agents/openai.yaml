@@ -1,0 +1,4 @@
+interface:
+  display_name: "TinyPNG Upload"
+  short_description: "Compress, upload, and return the final image link."
+  default_prompt: "Use $tinypng-upload-image to compress a user image with TinyPNG, upload the optimized file to the AnyWit admin uploader, and return the final uploaded link."

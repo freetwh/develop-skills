@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat DevTools Debug"
+  short_description: "Recover and debug stuck WeChat Mini Program DevTools sessions."
+  default_prompt: "Use this skill when debugging WeChat Developer Tools for UniApp or Mini Program projects, especially when recompiles keep showing a white screen or stale runtime errors."
